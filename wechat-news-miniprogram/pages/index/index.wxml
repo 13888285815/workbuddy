@@ -1,0 +1,11 @@
+<view class="container">
+  <view wx:for="{{newsList}}" wx:key="index" class="news-item">
+    <text class="news-title">{{item.title}}</text>
+    <text class="news-content">{{item.content}}</text>
+    <navigator url="/pages/detail/detail?id={{index}}" class="news-link">查看详情</navigator>
+  </view>
+</ls -la
+
+# 清理之前的目录
+rmro
+# ?pagrm -rf wechat-news-min"
